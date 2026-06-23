@@ -1,0 +1,25 @@
+.aboutus{
+    font-size: 28px;
+    padding-top: 10px;
+    padding-left: 200px;
+    padding-right: 200px;
+    color:  #030930;
+    padding-bottom: 300px;
+    
+}
+.header{
+    font-size: 72px;
+    text-align: center;
+    color: #030930;
+    margin-bottom: 20px;
+}
+.head2{
+    font-size: 80px;
+    text-align: center;
+    color: #030930;
+    background-color:  #e0f5f4;
+}
+.details{
+ text-align: center;
+ font-size:x-large;
+}

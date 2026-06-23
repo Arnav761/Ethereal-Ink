@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+body{
+    background-color: #FFFFFF;
+}
+
+*{
+    margin: 0;
+}
+.logo{
+    display: flex;
+}
+.logo .title{
+    padding: 21px 0px;
+    /* margin: 10px; */
+    font-size: 29px;
+    font-family: cursive;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #e0f5f4;
+
+}
+.logo img{
+    width: 95px;
+    height: 88px;
+}
+.right ul{
+    display: flex;
+}
+
+.right ul li{
+    list-style: none;
+    padding: inherit;
+}
+.right ul li a{
+    text-decoration: none;
+    cursor: pointer;
+    color: #030930;
+    font-size: 18px;
+    font-family: Poppins;
+
+}
+
+h1 {
+    text-align: center;
+    color: yellow;
+}
+h2{
+    font-size: 27px;
+    padding: 6px;
+}
+
+.head {
+    margin: 3px;
+}
+.boss{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #e6f3f1;
+    height: 450px;
+    width: 315px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+@media (max-width: 600px) {
+    .card {
+        flex: 0 1 calc(50% - 10px); /* Two items per row on small screens */
+    }
+}
+
+@media (max-width: 400px) {
+    .card {
+        flex: 0 1 calc(100% - 10px); /* One item per row on very small screens */
+    }
+}
+
+p{
+    font-size: 20px;
+    font-family: adobe-fangsong-std, sans-serif; 
+}
+.one{
+    padding-bottom: 7px;
+}
+
+.image img {
+    width: 301px;
+    height: 180px;
+    padding: 7px;
+    border-radius: 15px;
+}
+
+.capsules {
+    padding: 2px;
+    margin: 1px;
+}
+
+.capsules span {
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 13px;
+}
+
+.capsules span:hover {
+    background-color: #030930;
+    color: white;
+}
+
+.content {
+    padding: 0px 1px;
+    margin: 2px;
+    font-size: 15px;
+
+}
